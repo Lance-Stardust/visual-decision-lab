@@ -1,0 +1,11 @@
+project/build/
+__pycache__/
+*.exe
+*.pdb
+*.png
+*.zip
+*.log
+.env
+runtime/
+models/
+samples/
